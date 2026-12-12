@@ -1,0 +1,10 @@
+extends: obsidian
+configuration:
+  pageTitle: "8086"
+  baseUrl: charles386.github.io/8086-pages
+  analytics: null
+plugins:
+  - source: "@quartz-community/explicit-publish"
+    enabled: true
+  - source: "@quartz-community/og-image"
+    enabled: false
